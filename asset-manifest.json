@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Decision-Log/static/css/main.b6a212c4.css",
+    "main.js": "/Decision-Log/static/js/main.be4c4f47.js",
+    "static/js/453.2f77f316.chunk.js": "/Decision-Log/static/js/453.2f77f316.chunk.js",
+    "index.html": "/Decision-Log/index.html",
+    "main.b6a212c4.css.map": "/Decision-Log/static/css/main.b6a212c4.css.map",
+    "main.be4c4f47.js.map": "/Decision-Log/static/js/main.be4c4f47.js.map",
+    "453.2f77f316.chunk.js.map": "/Decision-Log/static/js/453.2f77f316.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6a212c4.css",
+    "static/js/main.be4c4f47.js"
+  ]
+}
